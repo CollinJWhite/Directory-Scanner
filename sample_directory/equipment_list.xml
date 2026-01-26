@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<equipment>
+    <item id="EQ-001" status="active"/>
+    <item id="EQ-002" status="inactive"/>
+    <item id="EQ-003" status="active"/>
+</equipment>

@@ -1,0 +1,4 @@
+[INFO] Project initialized
+[WARNING] Missing optional parameter
+[INFO] Processing complete
+[ERROR] Failed to load configuration

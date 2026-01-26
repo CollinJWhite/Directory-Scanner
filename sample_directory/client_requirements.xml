@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<requirements>
+    <requirement priority="high">Safety compliance</requirement>
+    <requirement priority="medium">Energy efficiency</requirement>
+    <requirement priority="low">Aesthetic design</requirement>
+</requirements>

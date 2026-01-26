@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+    <Placemark>
+        <name>Boundary Point A</name>
+        <Point>
+            <coordinates>-83.0001,39.9601,0</coordinates>
+        </Point>
+    </Placemark>
+    <Placemark>
+        <name>Boundary Point B</name>
+        <Point>
+            <coordinates>-82.9975,39.9620,0</coordinates>
+        </Point>
+    </Placemark>
+</Document>
+</kml>
